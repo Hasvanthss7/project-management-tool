@@ -1,0 +1,14 @@
+# Frontend
+project-management-ui/node_modules
+project-management-ui/dist
+
+# Backend
+ProjectManagement.Api/bin
+ProjectManagement.Api/obj
+
+# Visual Studio
+.vs
+*.user
+
+# Environment
+.env
